@@ -1,0 +1,65 @@
+    1  mkdir task-7-cli
+    2  cd task-7-cli/
+    3  ls
+    4  touch text.md
+    5  ls
+    6  code text.md
+    7  cat text.md 
+    8  cat text.md 
+    9  cd ..
+   10  cd task-7-cli/
+   11  ls
+   12  ls -l
+   13  man ls
+   14  help ls
+   15  ls --help
+   16  cat text.md 
+   17  mkdir my-awesome-website
+   18  rmdir my-awesome-website/
+   19  ls
+   20  mkdir my-wesite
+   21  ls
+   22  ls -l
+   23  rmdir my-wesite/
+   24  ls
+   25  touch mdn-example.md
+   26  ls
+   27  ls -l
+   28  mkdir move-file
+   29  mv mdn-example.md move-file/
+   30  ls
+   31  cd move-file/
+   32  ls
+   33  mv mdn-example.md mdn-renamed.md
+   34  ls
+   35  cd ..
+   36  mkdir new-file
+   37  mv new-file/ move-file/
+   38  cd move-file/
+   39  ls
+   40  ls -l
+   41  cd ..
+   42  cp text.md copied-text.md
+   43  cat copied-text.md 
+   44  cd move-file/
+   45  ls
+   46  rm new-file/
+   47  rmdir new-file/
+   48  ls
+   49  rm mdn-renamed.md 
+   50  ls
+   51  cd ..
+   52  ls -l
+   53  rmdir move-file/
+   54  ls -l
+   55  rm copied-text.md 
+   56  ls -l
+   57  wc -l text.md 
+   58  ls | wc -l
+   59  curl https://developer.mozilla.org/en-US/docs/Web/API/WindowOrWorkerGlobalScope/fetch
+   60  curl https://developer.mozilla.org/en-US/docs/Web/API/WindowOrWorkerGlobalScope/fetch -L -I | grep location
+   61  cat text.md 
+   62  curl https://developer.mozilla.org/en-US/docs/Web/API/WindowOrWorkerGlobalScope/fetch -L -I | grep location | awk '{print "https://developer.mozilla.org"$2}'
+   63  cat text.md 
+   64  history
+   65  history > my-All-GitBash-History.txt
